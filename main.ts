@@ -572,3 +572,4 @@ await runBot({
     return orders;
   },
 });
+// Keep each sprint bet modest so one reversal cannot erase earlier care.
